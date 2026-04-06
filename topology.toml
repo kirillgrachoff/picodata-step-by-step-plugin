@@ -1,0 +1,11 @@
+[tier.default]
+replicasets = 2
+replication_factor = 2
+
+[plugin.step-by-step]
+migration_context = [
+    { name = "example_name", value = "example_value" },
+]
+
+[plugin.step-by-step.service.example_service]
+tiers = ["default"]
